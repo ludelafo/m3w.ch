@@ -1,4 +1,8 @@
-# m3w.ch
+# ludelafo's self-hosting setup
+
+[![Licence](https://img.shields.io/github/license/ludelafo/self-hosting-setup)](./LICENSE.md)
+
+My self-hosting setup, and how to do it yourself.
 
 ![m3w.ch architecture](./diagrams/m3w-architecture.svg)
 

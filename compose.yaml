@@ -1,0 +1,9 @@
+services:
+  zensical:
+    container_name: zensical
+    image: zensical/zensical:0.1.4
+    user: 1000:1000
+    ports:
+      - 8000:8000
+    volumes:
+      - .:/docs

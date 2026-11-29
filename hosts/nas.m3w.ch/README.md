@@ -39,10 +39,10 @@ sudo apt update
 sudo apt install --yes git
 
 # Clone the repository
-git clone https://github.com/ludelafo/m3w.ch.git ~/m3w.ch
+git clone https://github.com/ludelafo/self-hosting-setup.git ~/self-hosting-setup
 
 # Go to this directory
-cd ~/m3w.ch/hosts/nas.m3w.ch
+cd ~/self-hosting-setup/hosts/nas.m3w.ch
 ```
 
 ## Set the timezone
@@ -271,7 +271,7 @@ directory at any time (a difference means the host or the repository must be
 updated):
 
 ```bash
-cd ~/m3w.ch/hosts/nas.m3w.ch
+cd ~/self-hosting-setup/hosts/nas.m3w.ch
 
 # Compare every file of the `etc` directory with the host
 find etc -type f -exec sh -c 'diff --unified "/$1" "$1" > /dev/null || echo "Different: /$1"' _ {} \;

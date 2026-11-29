@@ -1,29 +1,25 @@
 {
-	"[markdown]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"ansible.python.interpreterPath": "/bin/python3",
-	"cSpell.language": "en,fr",
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	"editor.formatOnPaste": true,
-	"editor.formatOnSave": true,
-	"editor.renderWhitespace": "all",
-	"editor.rulers": [80],
-	"files.encoding": "utf8",
-	"files.eol": "\n",
-	"files.insertFinalNewline": true,
-	"markdown.extension.toc.levels": "2..3",
-	"plantuml.render": "PlantUMLServer",
-	"plantuml.server": "http://plantuml:8080",
-	"prettier.endOfLine": "lf",
-	"prettier.printWidth": 80,
-	"prettier.proseWrap": "always",
-	"prettier.tabWidth": 2,
-	"prettier.useTabs": true,
-	"yaml.schemas": {
-		"https://doco.cd/latest/schemas/deploy.schema.json": [
-			"**/.doco-cd.yaml",
-			"**/.doco-cd.*.yaml"
-		]
-	}
+  "[python-markdown]": {
+    "editor.defaultFormatter": "zensical.zensical-studio"
+  },
+  "[toml]": {
+    "editor.defaultFormatter": "tamasfe.even-better-toml"
+  },
+  "cSpell.language": "en,fr",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.renderWhitespace": "all",
+  "editor.rulers": [80],
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 80,
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "yaml.schemas": {
+    "https://doco.cd/latest/schemas/deploy.schema.json": [
+      "**/.doco-cd.yaml",
+      "**/.doco-cd.*.yaml"
+    ]
+  }
 }

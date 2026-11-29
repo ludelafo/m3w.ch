@@ -362,10 +362,10 @@ the following commands are executed from this directory):
 doas apk add git ncdu vim
 
 # Clone the repository
-git clone https://github.com/ludelafo/m3w.ch.git ~/m3w.ch
+git clone https://github.com/ludelafo/self-hosting-setup.git ~/self-hosting-setup
 
 # Go to this directory
-cd ~/m3w.ch/hosts/raspberry.m3w.ch
+cd ~/self-hosting-setup/hosts/raspberry.m3w.ch
 ```
 
 Configure the hosts and DNS:
@@ -518,7 +518,7 @@ updated). `/etc/conf.d/beszel-agent` is always different: its `KEY` and `TOKEN`
 values are only set on the host.
 
 ```bash
-cd ~/m3w.ch/hosts/raspberry.m3w.ch
+cd ~/self-hosting-setup/hosts/raspberry.m3w.ch
 
 # Compare every file of the `etc` directory with the host
 find etc -type f -exec sh -c 'diff -u "/$1" "$1" > /dev/null || echo "Different: /$1"' _ {} \;
