@@ -1,0 +1,22 @@
+version = 1
+
+[lint.rules]
+abbreviation.duplicate-definition = "error"
+abbreviation.unused-definition = "error"
+attribute.duplicate-name = "error"
+attribute.rewritten-name = "error"
+code.indented = "error"
+container.empty-body = "error"
+document.first-heading-h1 = "error"
+fence.highlight-range = "error"
+fence.missing-language = "error"
+footnote.empty-definition = "error"
+heading.level-skip = "error"
+heading.multiple-h1 = "error"
+html.disallowed = "error"
+html.invalid-markdown-mode = "error"
+image.missing-alt = "error"
+link.empty-destination = "error"
+section.empty = "error"
+tab.duplicate-title = "error"
+tab.empty-title = "error"

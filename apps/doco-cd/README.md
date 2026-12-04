@@ -172,7 +172,7 @@ docker run --rm \
   -v <DOCO_CD_DATA_PATH of the host>:/data \
   -e SELF_UPDATE_ENABLED=true \
   -e DEPLOY_CONFIG_BASE_DIR=/hosts/<host> \
-  -e POLL_CONFIG="- url: https://github.com/ludelafo/m3w.ch.git
+  -e POLL_CONFIG="- url: https://github.com/ludelafo/self-hosting-setup.git
   reference: main" \
   ghcr.io/kimdre/doco-cd:<replace with the actual version from compose.yaml> apply-self --bootstrap
 
@@ -235,7 +235,7 @@ docker run --rm --network container:doco-cd \
   --request POST \
   --url 'http://localhost/v1/api/poll/run?wait=true' \
   --header "x-api-key: <api key>" \
-  --data '[{"url": "https://github.com/ludelafo/m3w.ch.git", "reference": "<branch>"}]'
+  --data '[{"url": "https://github.com/ludelafo/self-hosting-setup.git", "reference": "<branch>"}]'
 ```
 
 doco-cd reads the deployment configuration file of the host in the branch and
