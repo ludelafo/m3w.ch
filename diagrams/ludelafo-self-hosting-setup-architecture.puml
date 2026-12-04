@@ -1,4 +1,4 @@
-@startnwdiag m3w-architecture
+@startnwdiag ludelafo-self-hosting-setup-architecture
 !include <office/Concepts/application_generic>
 !include <office/Clouds/public_cloud>
 !include <office/Devices/cell_phone_generic>
@@ -19,7 +19,7 @@ legend {
 }
 </style>
 
-title m3w.ch architecture
+title ludelafo's self-hosting setup architecture
 
 legend
   **Legend**
